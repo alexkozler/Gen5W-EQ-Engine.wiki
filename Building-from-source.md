@@ -73,5 +73,5 @@ The paths are from the repository's top level.
 | `rescue/` | the rescue stick |
 | `stick/README-EQENGINE.txt` | the README that goes on the install stick |
 | `tests/`, `native/cpwtest/`, `native/drvtest/` | boot step, actions, install and uninstall scripts, filter, EQ on CarPlay, effects-list parsing and package metadata tests |
-| `tools/` | the signing helper, the package icon's generator (`tools/icon/`), a mockup renderer for the app's pages, and the Docker build environment |
+| `tools/` | the signing helper, the package icon's generator (`tools/icon/`), and the Docker build environment |
 | `images/` | screenshots for the README and the wiki (`position.png`: the page drawn at the car's size, with a real status bar) |
