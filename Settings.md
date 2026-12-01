@@ -4,7 +4,7 @@
 
 | Setting | What it does |
 |---|---|
-| **Equalizer** | The same switch as EQ on the EQ page. Off passes the audio through untouched |
+| **Equalizer** | The same switch as EQ on the EQ page: the sliders, bands and preamp. Loudness and Positional Sound keep playing |
 | **Clip guard** | The same switch as on the EQ page |
 | **48 kHz output** | On by default. Runs Android's main output at 48 kHz, so that Android Auto's music is not resampled. The line under it says what was measured, that CarPlay has the link, or what went wrong. [How it works](https://github.com/alexkozler/Gen5W-EQ-Engine/wiki/48-kHz-and-the-converter) |
 | **Audio converter** | Stock, High or Very high (the default). Used for Bluetooth audio, and for Android Auto's music only while the output is at 44.1 kHz. [Compared](https://github.com/alexkozler/Gen5W-EQ-Engine/wiki/48-kHz-and-the-converter#the-converters-compared) |
@@ -29,8 +29,9 @@ quieter, so that the conversion cannot overflow.
 
 | You want | Use |
 |---|---|
-| To compare with and without the EQ | **EQ** on the EQ page (instant) |
-| 48 kHz and the better converter, but no EQ | **Equalizer** off, everything else on ([details](https://github.com/alexkozler/Gen5W-EQ-Engine/wiki/48-kHz-and-the-converter#using-it-for-48-khz-only)) |
+| To compare with and without the EQ | **EQ** on the EQ page (about a tenth of a second) |
+| Untouched sound, at once | **EQ** off, [Loudness](https://github.com/alexkozler/Gen5W-EQ-Engine/wiki/Loudness) off, and on [Positional Sound](https://github.com/alexkozler/Gen5W-EQ-Engine/wiki/Positional-Sound) the seat, stereo width and mono bass Off |
+| 48 kHz and the better converter, but no EQ | As above, everything else on ([details](https://github.com/alexkozler/Gen5W-EQ-Engine/wiki/48-kHz-and-the-converter#using-it-for-48-khz-only)) |
 | CarPlay left alone | **EQ on CarPlay** off, then restart the car |
 | Completely stock sound, EQ Engine still installed | **EQ Engine** off, then restart the car |
 | EQ Engine gone | [Uninstall it](https://github.com/alexkozler/Gen5W-EQ-Engine#turning-it-off-and-uninstalling) |

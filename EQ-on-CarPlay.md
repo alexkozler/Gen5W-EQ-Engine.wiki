@@ -1,8 +1,7 @@
 CarPlay's music, wired or wireless, gets the same EQ (Easy or Expert), preamp, clip guard,
-listening position, stereo width and mono bass as Android Auto, with the same filter code, at
-CarPlay's own rate (44.1 or 48 kHz) and with nothing converted. The meter, the live view and the
+Positional Sound and Loudness as Android Auto, with the same filter code, at CarPlay's own rate (44.1 or 48 kHz) and with nothing converted. The meter, the live view and the
 Status page show CarPlay's music while it plays. Siri and calls are never processed. Added delay: 1.4 ms (the clip guard's
-look-ahead), plus the seat delay if you set one.
+look-ahead), plus the wait of the nearer speakers if you chose a seat.
 
 Settings > EQ on CarPlay turns it off (CarPlay is flat at once) or on again (from the next car
 start, or at once when it was on at this car start). If it cannot load, or the CarPlay app keeps restarting with it, it turns itself off and the

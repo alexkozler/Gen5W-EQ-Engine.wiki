@@ -4,6 +4,7 @@
 
 - [EQ page](https://github.com/alexkozler/Gen5W-EQ-Engine/wiki/EQ-page)
 - [Positional Sound](https://github.com/alexkozler/Gen5W-EQ-Engine/wiki/Positional-Sound)
+- [Loudness](https://github.com/alexkozler/Gen5W-EQ-Engine/wiki/Loudness)
 - [Settings](https://github.com/alexkozler/Gen5W-EQ-Engine/wiki/Settings)
 - [Status and Diagnostics](https://github.com/alexkozler/Gen5W-EQ-Engine/wiki/Status-and-Diagnostics)
 - [Troubleshooting](https://github.com/alexkozler/Gen5W-EQ-Engine/wiki/Troubleshooting)

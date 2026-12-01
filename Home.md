@@ -1,5 +1,5 @@
 What each page and button does, how it works underneath, and what to do when something is wrong.
-This describes **EQ Engine 0.8.0**. For installing, updating and uninstalling, see the
+This describes **EQ Engine 0.8.2**. For installing, updating and uninstalling, see the
 [project README](https://github.com/alexkozler/Gen5W-EQ-Engine#install).
 
 ## Using it
@@ -7,7 +7,8 @@ This describes **EQ Engine 0.8.0**. For installing, updating and uninstalling, s
 | Page | What is in it |
 |---|---|
 | [EQ page](https://github.com/alexkozler/Gen5W-EQ-Engine/wiki/EQ-page) | Easy and Expert, the preamp and Auto, Clip guard, Live, User 1-4, Curves on USB, Undo |
-| [Positional Sound](https://github.com/alexkozler/Gen5W-EQ-Engine/wiki/Positional-Sound) | Listening position, seat offset, stereo width, mono bass |
+| [Positional Sound](https://github.com/alexkozler/Gen5W-EQ-Engine/wiki/Positional-Sound) | Your seat, where the voices come from, stereo width, mono bass |
+| [Loudness](https://github.com/alexkozler/Gen5W-EQ-Engine/wiki/Loudness) | More bass and treble at low car volume, and where its presets come from |
 | [Settings](https://github.com/alexkozler/Gen5W-EQ-Engine/wiki/Settings) | Equalizer, 48 kHz output, the converter, EQ on CarPlay, restarting audio, turning EQ Engine off |
 | [Status and Diagnostics](https://github.com/alexkozler/Gen5W-EQ-Engine/wiki/Status-and-Diagnostics) | What each tile means, logs, the car report, screenshots |
 | [Troubleshooting](https://github.com/alexkozler/Gen5W-EQ-Engine/wiki/Troubleshooting) | By symptom and by message, plus common questions |

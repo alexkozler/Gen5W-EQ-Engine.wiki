@@ -27,11 +27,11 @@ clicks.
 
 ## Using it for 48 kHz only
 
-Switch the EQ off (EQ page, or Settings > Equalizer). The filter then passes the audio through
-bit-exact, while the 48 kHz output and the converter work as before. Leave Settings > 48 kHz
+Switch the EQ off (EQ page, or Settings > Equalizer), and leave Loudness off and Positional Sound's
+seat, stereo width and mono bass at Off. The filter then passes the audio through bit-exact, while the 48 kHz output and the converter work as before. Leave Settings > 48 kHz
 output on and the converter on Very high (both defaults), and keep Settings > EQ Engine on (it is
 the master switch). Status > Output should say "48 kHz, unconverted" while Android Auto plays.
-With the EQ off, CarPlay's music is passed through untouched too.
+With all of those off, CarPlay's music is passed through untouched too.
 
 ## How the switch works
 

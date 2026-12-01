@@ -27,6 +27,12 @@ centred signal comes back within 2 LSB of the original across the switch (PC tes
 of these settings the bands run on left and right exactly as in 0.7.7, bit for bit. Auto preamp
 then takes the largest level any input within full scale can reach at either speaker.
 
+## Loudness
+
+Two more shelves after the bands, one for the bass and one for the treble, the same on both speakers (and on
+mid and side). The app works out their gains from the car's volume and moves them there over half a second.
+What they are for, and where the presets come from: [Loudness](https://github.com/alexkozler/Gen5W-EQ-Engine/wiki/Loudness).
+
 ## Bands one octave wide, all the way up
 
 The common filter formula makes bands narrower near
@@ -48,7 +54,9 @@ All ten Easy sliders at +4 dB, at 48 kHz (calculated with the filter's own code)
 - Your boosts are handled in three stages: the preamp makes room, the clip guard catches what
   still goes over full scale, and TPDF dither is added only to samples that were changed.
 - Changes are click-free: filter settings glide over 1024 samples, and EQ on/off crossfades.
-- EQ off switches to a bit-exact path.
+- With the EQ off and nothing set on Positional Sound or Loudness, the audio takes a bit-exact path. With
+  one of those set, the bands and the preamp go off alone; that change goes through the dry sound (a fade of
+  about a tenth of a second), because a filter half way to nothing would ring.
 - Clipping already in the music cannot be undone: those samples arrive flat-topped, and Status
   counts them as "Arrived clipped".
 
@@ -62,6 +70,8 @@ Measured on the Ioniq 5, as a share of one of its four cores:
   for bit.
 - In mid/side mode (above) each band runs on two signals with two sets of settings; what that
   costs on the car has not been measured yet.
-- The live view, a 4096-point FFT of the output in 48 bands about 22 times a second, adds about
-  1.5% while the EQ page shows it. It is shown when that audio reaches the speakers, about 0.15 s
-  after the filter sees it.
+- The live view is an FFT of the output in 48 bands: 4096 points for the lower bands and 1024 for those
+  from about 600 Hz, about 47 times a second at 48 kHz. Up to 0.8.0 it was one 4096-point FFT about 22 times a
+  second, which added about 1.5% while the EQ page showed it; what it adds now has not been measured on its
+  own. Each reading is shown when its middle is heard: at 48 kHz about 0.17 s (the speaker link's buffer)
+  after the filter has processed it.

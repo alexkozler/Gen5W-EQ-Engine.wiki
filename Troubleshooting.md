@@ -11,6 +11,7 @@ wrong in most cases.
 - [CarPlay has no EQ](#carplay-has-no-eq)
 - [CarPlay itself misbehaves](#carplay-itself-misbehaves)
 - [It is not at 48 kHz](#it-is-not-at-48-khz)
+- [Loudness does nothing](#loudness-does-nothing)
 - [How it sounds](#how-it-sounds)
 - [After an audio restart](#after-an-audio-restart)
 - [USB, logs and other messages](#usb-logs-and-other-messages)
@@ -55,7 +56,8 @@ is gone at the next start: restart the head unit.
 
 ## The EQ is on, but I hear no difference
 
-1. **Is the EQ switch on?** The headline says "EQ off" when it is not.
+1. **Is the EQ switch on?** The headline says "EQ off" when it is not. Loudness and Positional Sound play
+   without it.
 2. **What is playing?** EQ Engine processes Android Auto, CarPlay and Bluetooth audio. FM and SiriusXM
    radio, navigation prompts, Siri and calls do not go through it
    ([the list](https://github.com/alexkozler/Gen5W-EQ-Engine#what-goes-through-it)).
@@ -131,20 +133,36 @@ before the music began.
 **About 1.6 dB louder at 48 kHz:** nothing is converted any more, so loud music reaches full scale.
 With EQ boosts, press Auto.
 
+## Loudness does nothing
+
+Is it on, and is the car's volume below Normal? The line at the top of the [Loudness](https://github.com/alexkozler/Gen5W-EQ-Engine/wiki/Loudness) page says what it
+adds at the volume now.
+
+| It says | What to do |
+|---|---|
+| "... from the next car start" | An older filter is still running (after an update). Restart the head unit |
+| "Reading the car volume…" | Wait a moment |
+| "Car volume not read: the factory audio service was not found (no lift)", or another reason there | Loudness cannot see this car's volume, so it adds nothing. Everything else works. Please [report it](#asking-for-help) |
+
+On the Positional Sound page, "With the EQ off, this plays from the next car start" means the same: restart the
+head unit once after the update.
+
 ## How it sounds
 
 | What you hear | Try |
 |---|---|
 | **Too quiet** | A low preamp (Auto sets one) makes everything quieter on purpose: turn the car's volume up. Audio converted with Very high is 1.6 dB quieter too |
-| **Pumping, dull or squashed when loud** | The boosts ask for more than full scale, and the clip guard is working hard (Status > Levels > guard). Press **Auto**, or use smaller boosts |
+| **Pumping, dull or squashed when loud** | The boosts ask for more than full scale, and the clip guard is working hard (Status > Levels > guard). Press **Auto**, or use smaller boosts. With Loudness on, set its Headroom to Lower preamp |
 | **Distorted** | Clip guard on, then Auto. If it is distorted with the EQ off too, it is not the EQ: "Arrived clipped" on Status counts clipping that is already there. For Bluetooth audio, set Settings > Audio converter to Very high: High can clip loud music |
-| **The voice is off to one side** | Positional Sound > Center, to compare. If it is centered for you only with a delay, [tune the seat offset](https://github.com/alexkozler/Gen5W-EQ-Engine/wiki/Positional-Sound#listening-position). Check the car's own balance too |
+| **The voice is off to one side** | Positional Sound > Off, to compare. With a seat chosen, [move the voices](https://github.com/alexkozler/Gen5W-EQ-Engine/wiki/Positional-Sound#your-seat-and-the-voices). Check the car's own balance too |
 | **Hollow, or the voice sounds distant** | Positional Sound > Stereo width > Off |
+| **Too much bass or treble at low volume** | [Loudness](https://github.com/alexkozler/Gen5W-EQ-Engine/wiki/Loudness): Gentle, less bass or treble, or off |
 | **No stereo** | Stereo width may be at 0 % |
 | **Boomy, or too much treble, with a flat EQ** | Settings > Factory sound settings: set Bass, Midrange and Treble to Center. The car's own controls still work after EQ Engine |
 
-To be sure it is the EQ: switch **EQ** off on the EQ page. That is bit-exact, so what you hear then is
-the music without the EQ (48 kHz output and the converter keep working).
+To be sure it is EQ Engine: switch **EQ** off on the EQ page, Loudness off, and the seat, stereo width and
+mono bass on Positional Sound to Off. That is bit-exact, so what you hear then is the music without any of it
+(48 kHz output and the converter keep working).
 
 ## After an audio restart
 
@@ -181,7 +199,7 @@ the music without the EQ (48 kHz output and the converter keep working).
 
 From the mildest:
 
-1. **EQ** off on the EQ page: untouched sound, at once.
+1. **EQ** off on the EQ page, Loudness off, and everything on Positional Sound Off: untouched sound, at once.
 2. Settings > **EQ on CarPlay** off, then restart the car: CarPlay is stock.
 3. Settings > **EQ Engine** off, then restart the car: everything is stock.
 4. [Uninstall](https://github.com/alexkozler/Gen5W-EQ-Engine#turning-it-off-and-uninstalling), then restart the head unit.
@@ -208,6 +226,8 @@ car).
 [More](https://github.com/alexkozler/Gen5W-EQ-Engine/wiki/EQ-page#preamp-and-auto).
 
 **Do Easy and Expert add up?** No. Only the mode you are in plays.
+
+**Does Loudness change the car's volume?** No. It reads the volume and sets nothing.
 
 **Why does moving one slider move the orange line elsewhere too?** A band is an octave wide, so its
 edges reach its neighbors. EQ Engine corrects for that at the band centers.

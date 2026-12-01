@@ -11,14 +11,14 @@ at once and saved by itself.
 | A | **Easy / Expert** | Switches between the ten sliders and the [parametric EQ](#expert). Each mode keeps its own EQ. The preamp is shared by both |
 | B | **Live** | Shows the music behind the curve (K). Off by default, and off again whenever you leave the app |
 | C | **Clip guard** | A limiter that acts only on samples a boost would push past full scale. Leave it on. The same switch is in Settings |
-| D | **EQ** | Everything on this page and on Positional Sound, on or off. Off passes the audio through bit for bit (1.3-1.4 ms later, the clip guard's look-ahead). 48 kHz output and the converter are separate and keep working |
-| E | **Headline** | The name of the EQ in use: Flat, User 1-4, or Custom once a band was changed. "CarPlay" is added while CarPlay's music goes through EQ Engine; "CarPlay, no EQ" or "CarPlay, no EQ now" [when it does not](https://github.com/alexkozler/Gen5W-EQ-Engine/wiki/Troubleshooting#carplay-has-no-eq) |
+| D | **EQ** | The sliders (or Expert's bands) and the preamp, on or off. [Positional Sound](https://github.com/alexkozler/Gen5W-EQ-Engine/wiki/Positional-Sound) and [Loudness](https://github.com/alexkozler/Gen5W-EQ-Engine/wiki/Loudness) go on playing (Loudness has its own switch, each Positional Sound setting its own Off). With those off too, the audio passes through bit for bit (1.3-1.4 ms later, the clip guard's look-ahead). 48 kHz output and the converter are separate and keep working |
+| E | **Headline** | The name of the EQ in use: Flat, User 1-4, or Custom once a band was changed. "CarPlay" is added while CarPlay's music goes through EQ Engine; "CarPlay, no EQ" or "CarPlay, no EQ now" [when it does not](https://github.com/alexkozler/Gen5W-EQ-Engine/wiki/Troubleshooting#carplay-has-no-eq). "EQ off" when the switch is off, and, in violet, what [Loudness](https://github.com/alexkozler/Gen5W-EQ-Engine/wiki/Loudness) adds right now |
 | F | **Preamp** | Turns the music down (or up) ahead of the EQ: -24 to +6 dB in 0.5 dB steps. Double-tap puts it back to 0 |
 | G | **Auto** | Sets the preamp for the current EQ, once. [More below](#preamp-and-auto) |
 | H | **Band sliders** | ±12 dB in 0.5 dB steps. Drag up or down anywhere in the column; a tap alone changes nothing; double-tap puts the band back to 0 |
 | I | **Peak / Shelf** | Only on 31 Hz and 16 kHz. [More below](#peak-or-shelf) |
 | J | **Orange line** | The filter's real response: what the sliders add up to |
-| K | **Live view** | How loud each part of the range is, after the EQ, timed to match what you hear. Its own scale runs from -72 dBFS at the bottom to -6 at the top; the dB scale beside it belongs to the sliders |
+| K | **Live view** | How loud each part of the range is, after the EQ, timed to match what you hear. Its own scale runs from -72 dBFS at the bottom to -6 at the top; the dB scale beside it belongs to the sliders. A violet strip along its top is what [Loudness](https://github.com/alexkozler/Gen5W-EQ-Engine/wiki/Loudness) adds |
 | L | **Output** | The level after EQ Engine. The bar and the number are the average, the white line is the peak, and 0 is full scale. While the clip guard works, the line under it says by how much ("guard -2.1 dB"); for CarPlay, see Levels on [Status](https://github.com/alexkozler/Gen5W-EQ-Engine/wiki/Status-and-Diagnostics) |
 | M | **Flat** | All sliders and the preamp to 0, and the EQ on. Peak/Shelf stays as it is |
 | N | **User 1-4** | Tap to load, press and hold to save. [More below](#user-1-4-and-curves-on-usb) |
@@ -57,7 +57,7 @@ This is one setting for each end. Flat and User 1-4 leave it alone.
 - A slot holds the preamp and the EQ of the mode it was saved in. Easy and Expert share the four
   slots: loading one saved in the other mode switches the page to that mode.
 - Loading a slot also turns the EQ on.
-- Not in a slot: Peak/Shelf, Clip guard, and everything on the Positional Sound page.
+- Not in a slot: Peak/Shelf, Clip guard, and everything on the Positional Sound and Loudness pages.
 - **Curves on USB > Save to stick** writes the slots to the stick's `EQENGINE_CURVES` folder, to
   keep them or to share them with other owners. **Load from stick** replaces the slots the stick has
   a curve for and leaves the others alone.
