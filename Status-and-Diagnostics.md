@@ -8,7 +8,7 @@ does not have EQ Engine's filter. [What to do](https://github.com/alexkozler/Gen
 | Tile | What it says |
 |---|---|
 | **Boot Step** | Whether EQ Engine's start-up step is in place. "Applied, confirmed" is normal; "confirmed" comes about 45 s after the start-up step. "Refused", "Off", "Crashed" and "Error" come with the reason. **Strikes** counts starts in a row that were never confirmed good; two turn EQ Engine off. **Unexpected restarts** counts the audio server's in this start |
-| **EQ Filter** | "On all music", "On CarPlay's music", "Connected, EQ off", "CarPlay, EQ off for now" (Siri, a call, or a switch is off), "On all music, EQ off" or "CarPlay, EQ switch off" (the EQ switch is off and Loudness or Positional Sound plays), "Restart the car" (just installed), or "Not connected" with the reason. Below it: since when, and the EQ in use |
+| **EQ Filter** | "On all music", "On CarPlay's music", "Connected, EQ off", "CarPlay, no EQ now" (Siri, a call, or a switch is off), "On all music, EQ off" or "CarPlay, EQ switch off" (the EQ switch is off and Loudness or Positional Sound plays), "Restart the head unit" (just installed), or "Not connected" with the reason. Below it: since when, and the EQ in use |
 | **Output** | The rate the music leaves at (next table) |
 | **Processing** | What the filter costs, as a share of one processor core's real time, with the average and longest time per buffer. Seen on the tested cars: 0.4 % (flat) to about 4.4 % (many bands, the live view and a lot of limiting) |
 | **Levels** | The average and the peaks. **Arrived clipped** counts flat-topped samples that were already in the music. **Guard** is what the clip guard does: "idle", or how far it turns peaks down |
@@ -39,5 +39,7 @@ Opened with the button on Status. Nothing here is needed for normal use.
 | **CarPlay** (nothing to tap) | Whether EQ Engine is in the CarPlay app, the music stream it sees, and what the EQ does. The switch is in Settings |
 
 Report, All logs and Screenshot need a USB stick plugged in, formatted exFAT or FAT32 (not the rescue
-stick). They write to its `EQENGINE` folder. What is in the report, and which of the two to send:
+stick). They write to its `EQENGINE` folder; the report and the logs are in English whatever language
+the app is in. While the report or the logs are being written, a message with a turning circle stays on the screen and then becomes the result:
+leave the stick in until then. A tap or a swipe hides it; the work goes on, and the result still comes. What is in the report, and which of the two to send:
 [Reporting a problem](https://github.com/alexkozler/Gen5W-EQ-Engine#reporting-a-problem).

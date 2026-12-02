@@ -50,6 +50,7 @@ bash tests/lab/run.sh                         # eqe_lab: link rates, Android's s
 python3 native/drvtest/tramp_test.py native/out/eqe_drvwatch.so \
     $NDK/toolchains/llvm/prebuilt/linux-x86_64/bin/llvm-readelf native/drvwatch_exports.txt
 python3 tests/meta/check_meta.py pkg/NEMESIS.data
+python3 tests/lang/check_lang.py .            # the app's texts in every language
 ```
 
 **Shell scripts** run on the head unit's `/system/bin/sh` (mksh) with toolbox only, so they use
@@ -70,8 +71,9 @@ The paths are from the repository's top level.
 | `native/aosp44/`, `third_party/aosp-af/` | Android 4.4.2 headers and audio code, for building and testing |
 | `pkg/` | the NEMESIS package: `NEMESIS.data`, its icon (`favicon.png`), the boot step (`bin/boot.sh`), the app's root actions and the 48 kHz keeper (`bin/act.sh`), install scripts, and the effects list overlay |
 | `app/` | the Android app (Java, no Gradle), and `Hold.java`, the 48 kHz switch's helper |
+| `app/res/` | the app's texts: `values/` in English, `values-ko/`, `values-fr/` and `values-es/` (`strings.xml` and `strings_ui.xml`: what the screens say; `said.xml`: what the scripts and the engine say, matched whole). A language is added with a folder of its own, an entry in `CODES` and `NAMES` in `L.java`, and one in `LANGS` in `tests/lang/check_lang.py` |
 | `rescue/` | the rescue stick |
 | `stick/README-EQENGINE.txt` | the README that goes on the install stick |
-| `tests/`, `native/cpwtest/`, `native/drvtest/` | boot step, actions, install and uninstall scripts, filter, EQ on CarPlay, effects-list parsing and package metadata tests |
+| `tests/`, `native/cpwtest/`, `native/drvtest/` | boot step, actions, install and uninstall scripts, filter, EQ on CarPlay, effects-list parsing, package metadata and language tests (`tests/lang/check_lang.py`, run by the build: every language has every text and the same placeholders, and no text is left in the code) |
 | `tools/` | the signing helper, the package icon's generator (`tools/icon/`), the Loudness presets' calculation (`tools/loudness/`), and the Docker build environment |
-| `images/` | screenshots for the README and the wiki (`position.png` and `loudness.png`: the 0.8.2 pages drawn on real 0.8.1 screenshots; the others are 0.7.4 screenshots with the rail redrawn, and `settings.png` with one line redrawn too) |
+| `images/` | screenshots for the README and the wiki (`position.png`, `loudness.png` and `settings.png`: pages drawn on real screenshots in the car's own letters; the others are 0.7.4 screenshots with the rail redrawn) |

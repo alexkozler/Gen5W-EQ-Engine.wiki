@@ -53,10 +53,20 @@ All ten Easy sliders at +4 dB, at 48 kHz (calculated with the filter's own code)
 - Double-precision arithmetic.
 - Your boosts are handled in three stages: the preamp makes room, the clip guard catches what
   still goes over full scale, and TPDF dither is added only to samples that were changed.
-- Changes are click-free: filter settings glide over 1024 samples, and EQ on/off crossfades.
-- With the EQ off and nothing set on Positional Sound or Loudness, the audio takes a bit-exact path. With
-  one of those set, the bands and the preamp go off alone; that change goes through the dry sound (a fade of
-  about a tenth of a second), because a filter half way to nothing would ring.
+- Changes do not click (in PC tests at most -53 dB of a tone, mostly at the measurement's floor). Small ones (every
+  band moved by at most 3 dB and a tenth of an octave) glide over 1024 samples (21 ms at 48 kHz). For larger ones, such
+  as loading another curve, adding or deleting a band, or the EQ switch while Loudness or Positional Sound plays, the
+  old and the new filters run side by side and the sound crossfades from one to the other over 2048 samples (43 ms),
+  because a filter half way between two very different ones would boost what neither does. In 59 PC tests with noise no
+  octave rose more than 0.3 dB above the loudest of the settings involved. Where the curves shift the phase
+  differently, one octave can dip meanwhile (3.8 dB at most in these tests, when a low cut was deleted).
+- The wait that moves the sound (Positional Sound) glides too, 1/256 of a sample for each sample: in PC tests a tone
+  dips by less than 0.4 dB while it moves, with no jump. Meanwhile the pitch of those speakers is off by 0.4 % at most
+  (7 cents).
+- Turning EQ Engine off or on while music plays fades over 2048 samples (Android's filter; tested on a PC).
+- With the EQ off and nothing set on Positional Sound or Loudness, the audio takes a bit-exact path; the EQ switch
+  then crossfades with the untouched sound over 2048 samples. With one of those set, the bands and the preamp go off
+  alone, as above.
 - Clipping already in the music cannot be undone: those samples arrive flat-topped, and Status
   counts them as "Arrived clipped".
 
@@ -65,7 +75,7 @@ All ten Easy sliders at +4 dB, at 48 kHz (calculated with the filter's own code)
 Measured on the Ioniq 5, as a share of one of its four cores:
 - 0.4-0.5% with a flat EQ.
 - Each band in use costs about 35 ns per stereo sample, the same in Android's audio server and in
-  the CarPlay app: 20 Expert bands came to about 3-4% with 0.7.3. 0.7.5 runs each band over a block
+  the CarPlay app: 20 Expert bands came to about 3-4% before 0.7.5, which runs each band over a block
   of samples, with 8-12% fewer instructions (counted in an ARM emulator) and the same output bit
   for bit.
 - In mid/side mode (above) each band runs on two signals with two sets of settings; what that

@@ -7,33 +7,43 @@ plays with the EQ switch off too. These are settings of their own: not part of U
 
 | | Control | What it does |
 |---|---|---|
-| A | **Seat** | Driver, Passenger or Off. Driver is the **left** seat and Passenger the **right** one, in any car. Tapping a front seat on the picture does the same |
-| B | **Voices slider** | Where the voices come from: left, the middle, right. Drag it left and they move left. Double-tap for the middle |
-| C | **Marker on the dashboard** | The same, on the picture: drag sideways anywhere below the windshield |
-| D | **Arrows** | One step (0.1 ms) at a time |
+| A | **Slider** | Moves the sound: drag it left and the sound moves left, drag it right and it moves right. Off, in the middle, is as recorded; the dots half way are 1.3 ms. Double-tap for Off |
+| B | **Center for** | Driver (the **left** seat) or Passenger (the **right** one), in any car: moves the sound to where you last left it for that seat, at first 1.3 ms (after an update: the delay you had, if it was 0.8 to 1.8 ms). Tapping a front seat on the picture does the same |
+| C | **Arrow on the dashboard** | The same move, on the picture: drag sideways anywhere below the windshield |
+| D | **Sound moved** | Off, and ◀ ▶: one step (0.1 ms) left or right |
 | E | **Dimmed speakers** | The ones that wait for the others, and how long |
 | F | **Width line** | The stereo width, drawn across the windshield. Drag it to change it; a tap does nothing |
 | G | **Stereo width** | 0 % (mono) to 150 % in 10 % steps. Off is 100 %, as recorded |
 | H | **Mono bass** | Off, or below 80, 120 or 150 Hz |
 
-## Your seat and the voices
+## Moving the sound
 
 In a front seat, one side's speakers are closer, so their sound arrives first and voices are pulled
-toward that side. EQ Engine lets the nearer side wait so that both arrive together. It changes no
-volumes: balance and fader stay with the car's own sound page.
+toward that side. Moving the sound away from you makes the nearer speakers wait, up to 2.6 ms, so that the
+voices come to the middle in front of you. It changes no volumes: balance and fader stay with the car's own
+sound page.
 
-1. Choose your seat. The first time, the voices start in the middle, with the nearer side waiting 1.3 ms.
-   That is estimated from the size of a cabin (1.1 to 1.6 ms from a front seat), not measured in a car. After
-   that your last setting is kept, mirrored for the other seat.
-2. Play something with a clear centered voice.
-3. Move the slider until the singer is where you want. Still on your side: move it away from you.
+1. Tap **Driver** or **Passenger**. At first that moves the sound 1.3 ms, to the right for the driver and
+   to the left for the passenger. That is estimated from the size of a cabin (1.1 to 1.6 ms from a front seat),
+   not measured in a car.
+2. Play something with a clear centered voice, and listen from that seat.
+3. Move the sound until the singer is in front of you. Still on your side: move it further away from you.
    Pulled to the far side: move it back.
 
-The centimeters are the same wait as a distance (sound travels about 34 cm in a millisecond). A wait set
-for one seat is wrong for the other: with passengers, use Off.
+While the sound is moved about as far as a front seat needs (0.8 to 1.8 ms), that seat is lit on the picture. A
+move in that range that has stood for two seconds is remembered for its seat, and the seat's chip brings it
+back later. (While a seat is lit, its chip changes nothing.)
 
-Settings from a version before 0.8.2 keep the delay they had (in 0.1 ms steps, at most 2.6 ms). A position
-between the seats becomes the nearer seat with that delay.
+**Moving it further to your own side changes little.** From the driver's seat the left speakers are heard first
+already, so left of Off there is not much to hear; from the passenger's seat the same goes for right of Off.
+
+The centimeters are the same wait as a distance (sound travels about 34 cm in a millisecond). A sound
+centered for one seat is off for the other: with passengers, set Sound moved to Off.
+
+While you drag, the waiting speakers glide to the new time: one step takes about 0.03 s, the whole range about
+0.7 s. [Why](https://github.com/alexkozler/Gen5W-EQ-Engine/wiki/How-the-EQ-works#clean-processing).
+
+Settings from an older version keep the delay they had (in 0.1 ms steps, at most 2.6 ms).
 
 ## Stereo width
 

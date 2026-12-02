@@ -1,5 +1,30 @@
 ![The Settings page](https://raw.githubusercontent.com/alexkozler/Gen5W-EQ-Engine/main/images/settings.png)
 
+(The app's page drawn on a real screenshot.)
+
+## Language
+
+At the top right. The app is in English, Korean (한국어), French (Français) and Spanish (Español).
+
+- **Automatic** uses the head unit's language. If that is not one of the four, EQ Engine asks once, when you first
+  open it, and stays in English if you choose none.
+- Choosing a language applies at once, with no restart. Undo's list is emptied and Live goes off, because the
+  screen is built again; the sound does not change.
+- The choice is kept by updates. After an uninstall and a restart it is gone, like all settings.
+- The logs and the car report stay in English (a screenshot shows the screen as it is). NEMESIS's and Android's own
+  messages are not EQ Engine's and do not change with this.
+- Names such as Android Auto, CarPlay, Siri and USB, and units such as Hz and dB, stay as they are in every language,
+  as in the head unit's own texts. User 1-4 are 사용자 1-4, Perso 1-4 and Perfil 1-4, and French writes numbers with a
+  decimal comma.
+
+<img src="https://raw.githubusercontent.com/wiki/alexkozler/Gen5W-EQ-Engine/images/language.png" alt="The list of languages" width="420">
+
+(Drawn on a PC from the app's own code; the car's letters look a little different.)
+
+The Korean, French and Spanish texts were written by an AI and checked by a second one, not by native speakers.
+If a text reads badly or does not fit, please [say which](https://github.com/alexkozler/Gen5W-EQ-Engine/issues): page, language and what it
+should say. The texts are in [`app/res`](https://github.com/alexkozler/Gen5W-EQ-Engine/tree/main/app/res), one folder for each language.
+
 ## Sound
 
 | Setting | What it does |
@@ -29,8 +54,8 @@ quieter, so that the conversion cannot overflow.
 
 | You want | Use |
 |---|---|
-| To compare with and without the EQ | **EQ** on the EQ page (about a tenth of a second) |
-| Untouched sound, at once | **EQ** off, [Loudness](https://github.com/alexkozler/Gen5W-EQ-Engine/wiki/Loudness) off, and on [Positional Sound](https://github.com/alexkozler/Gen5W-EQ-Engine/wiki/Positional-Sound) the seat, stereo width and mono bass Off |
+| To compare with and without the EQ | **EQ** on the EQ page (at once) |
+| Untouched sound, at once | **EQ** off, [Loudness](https://github.com/alexkozler/Gen5W-EQ-Engine/wiki/Loudness) off, and on [Positional Sound](https://github.com/alexkozler/Gen5W-EQ-Engine/wiki/Positional-Sound) Sound moved, Stereo width and Mono bass Off |
 | 48 kHz and the better converter, but no EQ | As above, everything else on ([details](https://github.com/alexkozler/Gen5W-EQ-Engine/wiki/48-kHz-and-the-converter#using-it-for-48-khz-only)) |
 | CarPlay left alone | **EQ on CarPlay** off, then restart the car |
 | Completely stock sound, EQ Engine still installed | **EQ Engine** off, then restart the car |

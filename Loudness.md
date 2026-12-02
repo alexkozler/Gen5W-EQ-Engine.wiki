@@ -52,15 +52,15 @@ the build checks that the app's presets match it).
 **What is not known: how loud your car is.** The standard works with real loudness, and EQ Engine only
 knows the car's volume number. How many dB one volume step is has not been measured, the steps are not
 equal, and they may differ between cars and amplifiers. All three presets put Low at 3 and Normal at 12:
-about what suited one Ioniq 5 with aftermarket speakers. A test build's presets (10, 20 and 30 dB quieter)
-were too strong there, so these are half that; they have not been played in a car yet. Set Normal to the
-volume you usually listen at when you listen properly, and Low to your low volume.
+about what suited one Ioniq 5 with aftermarket speakers. Amounts for music 10, 20 and 30 dB quieter were
+too strong there, so the presets are for half that. Set Normal to the volume you usually listen at when
+you listen properly, and Low to your low volume.
 
 ## What to expect
 
 - The standard is about single tones heard from the front by people with normal hearing. Music, road
   noise and the car's own tuning are not in it.
-- With Headroom on Clip guard, loud recordings make the clip guard work: on an Ioniq 5 (a test build, bass
+- With Headroom on Clip guard, loud recordings make the clip guard work: on an Ioniq 5 (with bass
   +3.5 and treble +2.0 dB) it was turning the music down 79 to 100 % of the time, by up to 3.8 dB. Use Lower preamp
   if you hear it.
 - EQ Engine reads the car's volume from the factory audio service and changes nothing there.

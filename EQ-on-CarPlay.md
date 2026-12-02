@@ -1,7 +1,7 @@
 CarPlay's music, wired or wireless, gets the same EQ (Easy or Expert), preamp, clip guard,
 Positional Sound and Loudness as Android Auto, with the same filter code, at CarPlay's own rate (44.1 or 48 kHz) and with nothing converted. The meter, the live view and the
 Status page show CarPlay's music while it plays. Siri and calls are never processed. Added delay: 1.4 ms (the clip guard's
-look-ahead), plus the wait of the nearer speakers if you chose a seat.
+look-ahead), plus the wait of the speakers on one side if you moved the sound.
 
 Settings > EQ on CarPlay turns it off (CarPlay is flat at once) or on again (from the next car
 start, or at once when it was on at this car start). If it cannot load, or the CarPlay app keeps restarting with it, it turns itself off and the
@@ -38,7 +38,7 @@ to run inside that app.
   in a separate process: that it finds TinyALSA, and that the car's file is the library it expects.
 - EQ Engine **does not restart the CarPlay app** to turn EQ on CarPlay on or off: that takes effect
   at the next car start. Restarting that app while a phone is connected loses the session (seen on
-  the test car with test builds). The one exception: if EQ Engine's layer could not load, CarPlay
+  the test car). The one exception: if EQ Engine's layer could not load, CarPlay
   cannot work in that run of the app anyway, so EQ Engine takes the layer off and restarts the app
   once, and only when it finds no phone connected; otherwise it asks you to restart the car.
 - If the CarPlay app restarts twice within two minutes with it, or the library cannot load, EQ

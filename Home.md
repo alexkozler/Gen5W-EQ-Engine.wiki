@@ -1,15 +1,28 @@
 What each page and button does, how it works underneath, and what to do when something is wrong.
-This describes **EQ Engine 0.8.2**. For installing, updating and uninstalling, see the
+This describes **EQ Engine 0.8.4**. For installing, updating and uninstalling, see the
 [project README](https://github.com/alexkozler/Gen5W-EQ-Engine#install).
+
+> [!NOTE]
+> **English** · The app is in English, Korean, French and Spanish:
+> [Language](https://github.com/alexkozler/Gen5W-EQ-Engine/wiki/Settings#language). This manual is in English and uses the English names of the pages and buttons.
+>
+> **한국어** · 앱을 한국어로 사용할 수 있습니다(**설정 > 언어**). 이 설명서는 영어로 되어 있으며, 페이지와 버튼 이름도 영어로 적혀 있습니다.
+> 앱에서 같은 이름을 보려면 앱 언어를 잠시 English로 바꾸세요.
+>
+> **Français** · L'app est disponible en français (**Réglages > Langue**). Ce manuel est en anglais et donne les noms anglais
+> des pages et des boutons : pour les retrouver, choisissez English dans l'app un moment.
+>
+> **Español** · La app está disponible en español (**Ajustes > Idioma**). Este manual está en inglés y usa los nombres en inglés
+> de las páginas y los botones: para encontrarlos, elija English en la app por un momento.
 
 ## Using it
 
 | Page | What is in it |
 |---|---|
 | [EQ page](https://github.com/alexkozler/Gen5W-EQ-Engine/wiki/EQ-page) | Easy and Expert, the preamp and Auto, Clip guard, Live, User 1-4, Curves on USB, Undo |
-| [Positional Sound](https://github.com/alexkozler/Gen5W-EQ-Engine/wiki/Positional-Sound) | Your seat, where the voices come from, stereo width, mono bass |
+| [Positional Sound](https://github.com/alexkozler/Gen5W-EQ-Engine/wiki/Positional-Sound) | The sound moved left or right, stereo width, mono bass |
 | [Loudness](https://github.com/alexkozler/Gen5W-EQ-Engine/wiki/Loudness) | More bass and treble at low car volume, and where its presets come from |
-| [Settings](https://github.com/alexkozler/Gen5W-EQ-Engine/wiki/Settings) | Equalizer, 48 kHz output, the converter, EQ on CarPlay, restarting audio, turning EQ Engine off |
+| [Settings](https://github.com/alexkozler/Gen5W-EQ-Engine/wiki/Settings) | Equalizer, 48 kHz output, the converter, EQ on CarPlay, restarting audio, turning EQ Engine off, the language |
 | [Status and Diagnostics](https://github.com/alexkozler/Gen5W-EQ-Engine/wiki/Status-and-Diagnostics) | What each tile means, logs, the car report, screenshots |
 | [Troubleshooting](https://github.com/alexkozler/Gen5W-EQ-Engine/wiki/Troubleshooting) | By symptom and by message, plus common questions |
 

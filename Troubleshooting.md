@@ -6,6 +6,9 @@ wrong in most cases.
 > Do anything that restarts Android's audio **parked, never while reversing**: the rear camera's
 > service runs in the same process and restarts with it.
 
+The messages are quoted in English. If the app is in another language, switch it for a moment:
+[Settings > Language](https://github.com/alexkozler/Gen5W-EQ-Engine/wiki/Settings#language).
+
 - [The EQ is not active at all](#the-eq-is-not-active-at-all)
 - [The EQ is on, but I hear no difference](#the-eq-is-on-but-i-hear-no-difference)
 - [CarPlay has no EQ](#carplay-has-no-eq)
@@ -23,7 +26,7 @@ wrong in most cases.
 
 | Message | What to do |
 |---|---|
-| "EQ Engine was just installed. Restart the car ..." or the EQ Filter tile says "Restart the car" | Restart the head unit. Android's audio loads EQ Engine when it starts |
+| "EQ Engine was just installed. Restart the head unit ..." or the EQ Filter tile says "Restart the head unit" | Restart the head unit. Android's audio loads EQ Engine when it starts |
 | "EQ Engine is not active this start" | Android's audio started a moment before EQ Engine in this start. Tap **Restart audio** (parked), or leave it: the next car start normally loads it. CarPlay is not affected. If it happens at most starts, please [report it](#asking-for-help) |
 | "Android doesn't list the EQ Engine filter ..." | Read the Boot Step tile on Status. If it says "Applied", restart the car, or use **Restart Android audio** (parked; the button is in Settings). If car restarts do not cure it, check that NEMESIS is still installed |
 | "attaching failed: ..." | Restart the car. If it happens again, please [report it](#asking-for-help) |
@@ -154,14 +157,14 @@ head unit once after the update.
 | **Too quiet** | A low preamp (Auto sets one) makes everything quieter on purpose: turn the car's volume up. Audio converted with Very high is 1.6 dB quieter too |
 | **Pumping, dull or squashed when loud** | The boosts ask for more than full scale, and the clip guard is working hard (Status > Levels > guard). Press **Auto**, or use smaller boosts. With Loudness on, set its Headroom to Lower preamp |
 | **Distorted** | Clip guard on, then Auto. If it is distorted with the EQ off too, it is not the EQ: "Arrived clipped" on Status counts clipping that is already there. For Bluetooth audio, set Settings > Audio converter to Very high: High can clip loud music |
-| **The voice is off to one side** | Positional Sound > Off, to compare. With a seat chosen, [move the voices](https://github.com/alexkozler/Gen5W-EQ-Engine/wiki/Positional-Sound#your-seat-and-the-voices). Check the car's own balance too |
+| **The voice is off to one side** | Positional Sound > Sound moved > Off, to compare. Then [move the sound](https://github.com/alexkozler/Gen5W-EQ-Engine/wiki/Positional-Sound#moving-the-sound) until it is right. Check the car's own balance too |
 | **Hollow, or the voice sounds distant** | Positional Sound > Stereo width > Off |
 | **Too much bass or treble at low volume** | [Loudness](https://github.com/alexkozler/Gen5W-EQ-Engine/wiki/Loudness): Gentle, less bass or treble, or off |
 | **No stereo** | Stereo width may be at 0 % |
 | **Boomy, or too much treble, with a flat EQ** | Settings > Factory sound settings: set Bass, Midrange and Treble to Center. The car's own controls still work after EQ Engine |
 
-To be sure it is EQ Engine: switch **EQ** off on the EQ page, Loudness off, and the seat, stereo width and
-mono bass on Positional Sound to Off. That is bit-exact, so what you hear then is the music without any of it
+To be sure it is EQ Engine: switch **EQ** off on the EQ page, Loudness off, and Sound moved, Stereo width and
+Mono bass on Positional Sound to Off. That is bit-exact, so what you hear then is the music without any of it
 (48 kHz output and the converter keep working).
 
 ## After an audio restart
@@ -185,7 +188,7 @@ mono bass on Positional Sound to Off. That is bit-exact, so what you hear then i
 | "the stick has no EQENGINE_CURVES folder" | Curves on USB > Save to stick makes one. The folder must be at the stick's top level |
 | "The stick's EQENGINE_CURVES folder has no user1..user4.txt" | The files in it must have exactly those names |
 | "Left alone, not a curve file: User ..." | That file is not one of EQ Engine's curves, or was changed. The slot keeps what it had |
-| "Still working on the last action." | Wait for it to finish |
+| "Still working on the last action." | Wait for it to finish: the message with the turning circle becomes its result. If you swiped that message away, the result comes as a new one |
 | "EQ Engine could not reach NEMESIS's root access ..." | [Install](https://github.com/alexkozler/Gen5W-EQ-Engine#install) EQ Engine again (or update NEMESIS), then restart the head unit |
 | "Couldn't open sound settings: ..." | Open the car's own sound page instead. Some cars may have it elsewhere |
 | A screenshot shows the Android Auto or CarPlay picture black | Their picture may not be part of what Android can capture |
@@ -210,7 +213,7 @@ From the mildest:
 
 Open an [issue](https://github.com/alexkozler/Gen5W-EQ-Engine/issues) with:
 - your car (model, year, trim, region, audio system) and the head unit's software number;
-- what you did, what you expected and what happened, and the exact message;
+- what you did, what you expected and what happened, and the exact message (in any language);
 - whether it happens with Android Auto, CarPlay (wired or wireless) or Bluetooth;
 - other add-ons you have installed (NEMESIS packages, HMG-API and its mods);
 - a **car report**: play music, then Status > Diagnostics > Report. Read it before posting it.
@@ -240,6 +243,8 @@ Use Shelf on 16 kHz to keep the level above it.
 
 **Does it change the radio, navigation or calls?** No.
 [What goes through it](https://github.com/alexkozler/Gen5W-EQ-Engine#what-goes-through-it).
+
+**Which languages is it in?** English, Korean, French and Spanish. [More](https://github.com/alexkozler/Gen5W-EQ-Engine/wiki/Settings#language).
 
 **Does it need HMG-API?** No, and it works alongside it. [More](https://github.com/alexkozler/Gen5W-EQ-Engine/wiki/EQ-on-CarPlay#with-other-add-ons).
 
