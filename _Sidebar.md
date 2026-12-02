@@ -16,6 +16,12 @@
 - [48 kHz and the converter](https://github.com/alexkozler/Gen5W-EQ-Engine/wiki/48-kHz-and-the-converter)
 - [Building from source](https://github.com/alexkozler/Gen5W-EQ-Engine/wiki/Building-from-source)
 
+**Install in other languages**
+
+- [한국어](https://github.com/alexkozler/Gen5W-EQ-Engine/wiki/%EC%84%A4%EC%B9%98-%28%ED%95%9C%EA%B5%AD%EC%96%B4%29)
+- [Français](https://github.com/alexkozler/Gen5W-EQ-Engine/wiki/Installation-%28fran%C3%A7ais%29)
+- [Español](https://github.com/alexkozler/Gen5W-EQ-Engine/wiki/Instalaci%C3%B3n-%28espa%C3%B1ol%29)
+
 **The project**
 
 - [README and install](https://github.com/alexkozler/Gen5W-EQ-Engine#install)

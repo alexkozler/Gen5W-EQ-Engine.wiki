@@ -6,13 +6,13 @@ This describes **EQ Engine 0.8.4**. For installing, updating and uninstalling, s
 > **English** · The app is in English, Korean, French and Spanish:
 > [Language](https://github.com/alexkozler/Gen5W-EQ-Engine/wiki/Settings#language). This manual is in English and uses the English names of the pages and buttons.
 >
-> **한국어** · 앱을 한국어로 사용할 수 있습니다(**설정 > 언어**). 이 설명서는 영어로 되어 있으며, 페이지와 버튼 이름도 영어로 적혀 있습니다.
+> **한국어** · 앱을 한국어로 사용할 수 있습니다(**설정 > 언어**). [설치 안내](https://github.com/alexkozler/Gen5W-EQ-Engine/wiki/%EC%84%A4%EC%B9%98-%28%ED%95%9C%EA%B5%AD%EC%96%B4%29). 이 설명서는 영어로 되어 있으며, 페이지와 버튼 이름도 영어로 적혀 있습니다.
 > 앱에서 같은 이름을 보려면 앱 언어를 잠시 English로 바꾸세요.
 >
-> **Français** · L'app est disponible en français (**Réglages > Langue**). Ce manuel est en anglais et donne les noms anglais
+> **Français** · L'app est disponible en français (**Réglages > Langue**). [Installation](https://github.com/alexkozler/Gen5W-EQ-Engine/wiki/Installation-%28fran%C3%A7ais%29). Ce manuel est en anglais et donne les noms anglais
 > des pages et des boutons : pour les retrouver, choisissez English dans l'app un moment.
 >
-> **Español** · La app está disponible en español (**Ajustes > Idioma**). Este manual está en inglés y usa los nombres en inglés
+> **Español** · La app está disponible en español (**Ajustes > Idioma**). [Instalación](https://github.com/alexkozler/Gen5W-EQ-Engine/wiki/Instalaci%C3%B3n-%28espa%C3%B1ol%29). Este manual está en inglés y usa los nombres en inglés
 > de las páginas y los botones: para encontrarlos, elija English en la app por un momento.
 
 ## Using it
