@@ -6,6 +6,8 @@
 
 ## Avant de commencer
 
+- EQ Engine ne fonctionne que sur les unités centrales Gen5W **sous Android**, celles sur lesquelles NEMESIS peut être
+  installé. Les unités sous Linux (ccOS) ne peuvent pas l'utiliser.
 - **NEMESIS** doit être installé sur l'unité centrale (voir son [README](https://github.com/xwtk/hmg_nemesis#readme)). EQ Engine
   n'a besoin de rien d'autre.
 - Téléchargez `eqengine-stick-<version>.zip` et `eqengine-rescue-stick-<version>.zip` (la même version) dans les
