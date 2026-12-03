@@ -1,8 +1,8 @@
 Hearing is less sensitive to low and very high frequencies when music plays quietly, so music that
 sounds right at a normal volume sounds thin when you turn it down. Loudness gives some of that back
 at low car volume and takes it away again as you turn the volume up. It is off by default, works on
-Android Auto, CarPlay and Bluetooth audio (reading the car's volume has only been seen with Android Auto so
-far), and is not part of User 1-4, Flat or Undo.
+Android Auto, CarPlay and Bluetooth audio (reading the car's volume has been seen with Android Auto and CarPlay;
+Bluetooth audio not yet), and is not part of User 1-4, Flat or Undo.
 
 ![The Loudness page, with a letter on each control](https://raw.githubusercontent.com/wiki/alexkozler/Gen5W-EQ-Engine/images/loudness.png)
 
@@ -17,8 +17,7 @@ far), and is not part of User 1-4, Flat or Undo.
 | E | **Normal** | From this volume up, nothing is added. Between the two it changes smoothly |
 | F | **Gentle, Moderate, Strong** | Starting points (below). Changing an amount, a frequency or a volume makes it **Custom**; tapping Custom keeps what is set |
 | G, H | **Bass, Treble** | The most that is added, in 0.5 dB steps. Tap the frequency to change where it starts |
-| I | **Headroom: Clip guard** | The rest of the music keeps its level until the lift makes a peak too large; then the clip guard turns everything down for a moment. On loud recordings that is much of the time. It needs the Clip guard switch on the EQ page; with that off, loud peaks can clip |
-| I | **Headroom: Lower preamp** | Everything plays lower by the largest lift, the same at every volume, so there is room for it. It does not move the preamp slider |
+| I | **Headroom** | How much the preamp is lowered now to make room for the lift: the larger of the bass and treble added at this volume. All of it at and below Low, less as the volume goes up, nothing from Normal. It does not move the preamp slider |
 
 On the [EQ page](https://github.com/alexkozler/Gen5W-EQ-Engine/wiki/EQ-page), the live view shows what Loudness adds as a violet strip along its top, and the
 headline says how much.
@@ -60,7 +59,9 @@ you listen properly, and Low to your low volume.
 
 - The standard is about single tones heard from the front by people with normal hearing. Music, road
   noise and the car's own tuning are not in it.
-- With Headroom on Clip guard, loud recordings make the clip guard work: on an Ioniq 5 (with bass
-  +3.5 and treble +2.0 dB) it was turning the music down 79 to 100 % of the time, by up to 3.8 dB. Use Lower preamp
-  if you hear it.
-- EQ Engine reads the car's volume from the factory audio service and changes nothing there.
+- The preamp goes down by the lift, so at low volume the rest of the music plays that much quieter (at most by the
+  larger of Bass and Treble); turn the car's volume up a step if you miss it. In exchange the lift has room, and the
+  clip guard should seldom have to turn loud recordings down for it (in PC tests). (When the clip guard made the room instead, it was
+  turning the music down 60 to 100 % of the time on an Ioniq 5 with bass +3.5 and treble +2.0 dB.)
+- EQ Engine reads the car's volume from the factory audio service and changes nothing there. It follows the music's
+  volume: during a navigation prompt, or while nothing plays, it keeps the music's.

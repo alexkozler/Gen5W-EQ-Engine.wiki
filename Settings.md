@@ -55,7 +55,7 @@ quieter, so that the conversion cannot overflow.
 | You want | Use |
 |---|---|
 | To compare with and without the EQ | **EQ** on the EQ page (at once) |
-| Untouched sound, at once | **EQ** off, [Loudness](https://github.com/alexkozler/Gen5W-EQ-Engine/wiki/Loudness) off, and on [Positional Sound](https://github.com/alexkozler/Gen5W-EQ-Engine/wiki/Positional-Sound) Sound moved, Stereo width and Mono bass Off |
+| Untouched sound, at once (within a few seconds right after the clip guard worked hard) | **EQ** off, [Loudness](https://github.com/alexkozler/Gen5W-EQ-Engine/wiki/Loudness) off, and on [Positional Sound](https://github.com/alexkozler/Gen5W-EQ-Engine/wiki/Positional-Sound) Sound moved, Stereo width and Mono bass Off |
 | 48 kHz and the better converter, but no EQ | As above, everything else on ([details](https://github.com/alexkozler/Gen5W-EQ-Engine/wiki/48-kHz-and-the-converter#using-it-for-48-khz-only)) |
 | CarPlay left alone | **EQ on CarPlay** off, then restart the car |
 | Completely stock sound, EQ Engine still installed | **EQ Engine** off, then restart the car |

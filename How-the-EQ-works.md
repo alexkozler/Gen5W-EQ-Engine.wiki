@@ -53,6 +53,11 @@ All ten Easy sliders at +4 dB, at 48 kHz (calculated with the filter's own code)
 - Double-precision arithmetic.
 - Your boosts are handled in three stages: the preamp makes room, the clip guard catches what
   still goes over full scale, and TPDF dither is added only to samples that were changed.
+- The clip guard looks 64 samples ahead (1.3 ms at 48 kHz), so it turns the level down along a ramp that ends at the
+  peak instead of cutting the peak off. After the peak it holds that level for 20 ms, then brings it back with a 300 ms
+  time constant, so it hardly changes the level within a bass note's cycle. In a PC test with two tones the
+  distortion it adds while limiting is -95 dB or lower, at the measurement's floor. Like any limiter it makes the
+  loud parts a little quieter: if you hear it working, press Auto.
 - Changes do not click (in PC tests at most -53 dB of a tone, mostly at the measurement's floor). Small ones (every
   band moved by at most 3 dB and a tenth of an octave) glide over 1024 samples (21 ms at 48 kHz). For larger ones, such
   as loading another curve, adding or deleting a band, or the EQ switch while Loudness or Positional Sound plays, the

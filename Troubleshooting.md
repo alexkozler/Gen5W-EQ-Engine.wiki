@@ -155,7 +155,7 @@ head unit once after the update.
 | What you hear | Try |
 |---|---|
 | **Too quiet** | A low preamp (Auto sets one) makes everything quieter on purpose: turn the car's volume up. Audio converted with Very high is 1.6 dB quieter too |
-| **Pumping, dull or squashed when loud** | The boosts ask for more than full scale, and the clip guard is working hard (Status > Levels > guard). Press **Auto**, or use smaller boosts. With Loudness on, set its Headroom to Lower preamp |
+| **Pumping, dull or squashed when loud** | The boosts ask for more than full scale, and the clip guard is working hard (Status > Levels > guard). Press **Auto**, or use smaller boosts |
 | **Distorted** | Clip guard on, then Auto. If it is distorted with the EQ off too, it is not the EQ: "Arrived clipped" on Status counts clipping that is already there. For Bluetooth audio, set Settings > Audio converter to Very high: High can clip loud music |
 | **The voice is off to one side** | Positional Sound > Sound moved > Off, to compare. Then [move the sound](https://github.com/alexkozler/Gen5W-EQ-Engine/wiki/Positional-Sound#moving-the-sound) until it is right. Check the car's own balance too |
 | **Hollow, or the voice sounds distant** | Positional Sound > Stereo width > Off |
@@ -202,7 +202,8 @@ Mono bass on Positional Sound to Off. That is bit-exact, so what you hear then i
 
 From the mildest:
 
-1. **EQ** off on the EQ page, Loudness off, and everything on Positional Sound Off: untouched sound, at once.
+1. **EQ** off on the EQ page, Loudness off, and everything on Positional Sound Off: untouched sound, at once (within a few
+   seconds if the clip guard was turning the music down just before).
 2. Settings > **EQ on CarPlay** off, then restart the car: CarPlay is stock.
 3. Settings > **EQ Engine** off, then restart the car: everything is stock.
 4. [Uninstall](https://github.com/alexkozler/Gen5W-EQ-Engine#turning-it-off-and-uninstalling), then restart the head unit.
