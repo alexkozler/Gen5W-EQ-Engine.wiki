@@ -46,6 +46,7 @@ sh native/cpwtest/run.sh                      # EQ on CarPlay against stand-ins 
 python3 native/cpwtest/exports_test.py native/out/eqe_cpwatch.so \
     $NDK/toolchains/llvm/prebuilt/linux-x86_64/bin/llvm-readelf
 sh native/drvtest/run.sh                      # driver watch against a stand-in driver
+bash tests/shot/run.sh                        # eqe_shot (Screenshot to USB) against a stand-in kernel
 bash tests/lab/run.sh                         # eqe_lab: link rates, Android's settings, symbol tables
 python3 native/drvtest/tramp_test.py native/out/eqe_drvwatch.so \
     $NDK/toolchains/llvm/prebuilt/linux-x86_64/bin/llvm-readelf native/drvwatch_exports.txt
@@ -67,6 +68,7 @@ The paths are from the repository's top level.
 | `native/cpwatch.c`, `native/cpeq.h` | EQ on CarPlay: the library laid over the CarPlay app's JNI library, and the files it shares with the app |
 | `vhq/` | EQ Engine's converter tables: the design script, the generated tables and their tests, and the measurement of Android's stock linear converter |
 | `native/eqe_lab.c` | root helper: the links' real rate, Android's run-time settings, symbol tables for the report, EQ on CarPlay's check before use |
+| `native/eqe_shot.c` | Screenshot to USB from the display's own write-back, on the kernel builds it was tested on (else screencap) |
 | `native/drvwatch.c`, `native/gen_tramp.py` | a driver watch for troubleshooting (not in the app's screens since 0.7.5) |
 | `native/aosp44/`, `third_party/aosp-af/` | Android 4.4.2 headers and audio code, for building and testing |
 | `pkg/` | the NEMESIS package: `NEMESIS.data`, its icon (`favicon.png`), the boot step (`bin/boot.sh`), the app's root actions and the 48 kHz keeper (`bin/act.sh`), install scripts, and the effects list overlay |
@@ -74,6 +76,6 @@ The paths are from the repository's top level.
 | `app/res/` | the app's texts: `values/` in English, `values-ko/`, `values-fr/` and `values-es/` (`strings.xml` and `strings_ui.xml`: what the screens say; `said.xml`: what the scripts and the engine say, matched whole). A language is added with a folder of its own, an entry in `CODES` and `NAMES` in `L.java`, and one in `LANGS` in `tests/lang/check_lang.py` |
 | `rescue/` | the rescue stick |
 | `stick/README-EQENGINE.txt` | the README that goes on the install stick |
-| `tests/`, `native/cpwtest/`, `native/drvtest/` | boot step, actions, install and uninstall scripts, filter, EQ on CarPlay, effects-list parsing, package metadata and language tests (`tests/lang/check_lang.py`, run by the build: every language has every text and the same placeholders, and no text is left in the code) |
+| `tests/`, `native/cpwtest/`, `native/drvtest/` | boot step, actions, install and uninstall scripts, filter, EQ on CarPlay, screenshots, effects-list parsing, package metadata and language tests (`tests/lang/check_lang.py`, run by the build: every language has every text and the same placeholders, and no text is left in the code) |
 | `tools/` | the signing helper, the package icon's generator (`tools/icon/`), the Loudness presets' calculation (`tools/loudness/`), and the Docker build environment |
-| `images/` | screenshots for the README and the wiki (`position.png`, `loudness.png` and `settings.png`: pages drawn on real screenshots in the car's own letters; the others are 0.7.4 screenshots with the rail redrawn) |
+| `images/` | screenshots for the README and the wiki (`position.png`, `loudness.png` and `settings.png`: pages drawn on real screenshots in the car's own letters; the others are 0.7.4 screenshots with the rail redrawn, and Expert's Width row drawn as 0.8.6 has it) |

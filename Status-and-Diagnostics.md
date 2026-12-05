@@ -34,7 +34,7 @@ Opened with the button on Status. Nothing here is needed for normal use.
 | **Detailed logging** | Writes down every change, and a summary of the audio every 30 s. For chasing a problem; every update turns it off |
 | **Report** | Makes a **car report**: one text file meant for sharing. Play music first; it takes about 50 s |
 | **All logs** | Saves everything, including Android's system log. **Private:** it holds your phone's name, Bluetooth addresses, song titles and possibly navigation details |
-| **Screenshot to USB** | Takes a picture of whatever is on screen 5 s after the tap, straight to the stick |
+| **Screenshot to USB** | Takes a picture of whatever is on screen 5 s after the tap, straight to the stick. [How](#screenshots) |
 | **Record 120 s** | Records two minutes of Android's log, with snapshots of the audio system before and after. All logs copies it to the stick. Only if someone asks for it |
 | **CarPlay** (nothing to tap) | Whether EQ Engine is in the CarPlay app, the music stream it sees, and what the EQ does. The switch is in Settings |
 
@@ -43,3 +43,15 @@ stick). They write to its `EQENGINE` folder; the report and the logs are in Engl
 the app is in. While the report or the logs are being written, a message with a turning circle stays on the screen and then becomes the result:
 leave the stick in until then. A tap or a swipe hides it; the work goes on, and the result still comes. What is in the report, and which of the two to send:
 [Reporting a problem](https://github.com/alexkozler/Gen5W-EQ-Engine#reporting-a-problem).
+
+### Screenshots
+
+On the kernel build it was tested on (for now one, the US Ioniq 5's on 260903), Screenshot to USB takes the
+picture from the display's own write-back: the screen exactly as the display shows it, Android Auto's picture
+included. Another car, even on 260903, uses it only once its kernel build is added; the car report shows the
+build's checksum. The write-back is not used while a camera video device is in use (the rear camera's picture
+uses the same display), and the picture then comes from Android's screencap. Everywhere else screencap takes
+every picture: it draws Android Auto's picture squeezed to about two thirds of its height, and a video picture
+may come out black. If the write-back ever fails to take a picture, EQ Engine stops using it on that head unit
+until it is updated or installed again. The car report's checks say whether this head unit's screenshots come
+from the write-back or from screencap.

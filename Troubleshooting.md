@@ -191,7 +191,7 @@ Mono bass on Positional Sound to Off. That is bit-exact, so what you hear then i
 | "Still working on the last action." | Wait for it to finish: the message with the turning circle becomes its result. If you swiped that message away, the result comes as a new one |
 | "EQ Engine could not reach NEMESIS's root access ..." | [Install](https://github.com/alexkozler/Gen5W-EQ-Engine#install) EQ Engine again (or update NEMESIS), then restart the head unit |
 | "Couldn't open sound settings: ..." | Open the car's own sound page instead. Some cars may have it elsewhere |
-| A screenshot shows the Android Auto or CarPlay picture black | Their picture may not be part of what Android can capture |
+| A screenshot shows Android Auto's picture squeezed, or Android Auto's or CarPlay's picture black | That picture came from Android's screencap, which is used where the display's write-back is not ([Screenshots](https://github.com/alexkozler/Gen5W-EQ-Engine/wiki/Status-and-Diagnostics#screenshots)) |
 | "The live view needs the EQ connected to the music" | See [The EQ is not active at all](#the-eq-is-not-active-at-all) |
 | NEMESIS Manager: "Warning: Activity not started, its current task has been brought to the front" | Harmless. EQ Engine was already running, and opens |
 
