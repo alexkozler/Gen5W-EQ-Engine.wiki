@@ -88,9 +88,9 @@ meter.
 | E | **◀ ▶** | Select the band below or above |
 | F | **L+R / Mid / Side** | What the band works on; tap to step through the three. [More below](#lr-mid-or-side) |
 | G | **Type** | Peak, Low shelf, High shelf or Low cut. [More below](#types) |
-| H | **Frequency** | 20 Hz to 20 kHz. − and + move it a 24th of an octave; tap the value to type one |
+| H | **Frequency** | 20 Hz to 20 kHz. − and + move it a 24th of an octave; tap its name or value to type one (a decimal point is allowed) |
 | I | **Gain** | ±15 dB. − and + move it 0.5 dB, dragging the dot 0.1 dB. A low cut has none |
-| J | **Width** | Shown as the band's Q; a peak's width in octaves is beside the name. − and + move the Q about 6 %; tap the value to type one: a peak Q 0.27 to 14.4 (4 to 0.1 octave), a low cut Q 0.5 to 2 (0.707 is its flattest). The car's number pad has no decimal point: type the nearest whole number, then use − and +. Shelves have a fixed slope |
+| J | **Width** | Shown as the band's Q; a peak's width in octaves is beside the name. − and + move the Q about 6 %; tap its name or value to type one: a peak Q 0.27 to 14.4 (4 to 0.1 octave), a low cut Q 0.5 to 2 (0.707 is its flattest). Shelves have a fixed slope |
 | K | **+ Add band** | Adds a 0 dB, one-octave peak in the widest gap between the bands |
 | L | **Delete band** | Deletes the selected band |
 
