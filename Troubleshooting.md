@@ -87,7 +87,7 @@ Look at Settings > EQ on CarPlay, then at the CarPlay card in Diagnostics.
 | "Off: CarPlay plays without EQ Engine" | Turn it on |
 | "Off: CarPlay is flat now; EQ Engine leaves the CarPlay app at the next car start" | Normal after switching it off |
 | "Turned itself off at this start ..." | See the notice it showed, and the table below |
-| "Loaded at the car start, but it found no audio to work on" | Your car's CarPlay app differs from the tested ones. CarPlay plays untouched. Please [report it](#asking-for-help) |
+| "Loaded at the car start, but it found no audio to work on" | CarPlay plays untouched. With EQ Engine 0.8.7 or older, another package that taps CarPlay's music can cause this: update to 0.8.8 ([why](https://github.com/alexkozler/Gen5W-EQ-Engine/wiki/EQ-on-CarPlay#with-other-add-ons)). With 0.8.8, either another package changed the CarPlay audio library in a way EQ Engine leaves alone, or your car's CarPlay app differs from the tested ones: please [report it](#asking-for-help) |
 | "This unit has no factory CarPlay app" | Nothing to do: there is nothing to process |
 | "EQ Engine is off" | Turn on Settings > EQ Engine. If it goes off again, read the Boot Step tile on Status |
 

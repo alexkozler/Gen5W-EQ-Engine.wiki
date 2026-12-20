@@ -1,4 +1,4 @@
-<!-- made from README.md's install steps, sha1 bcad750dd51b -->
+<!-- made from README.md's install steps, sha1 98568beb44b7 -->
 > [!NOTE]
 > Esta página resume en español las instrucciones de instalación del README en inglés. La tradujo una IA y no la ha revisado un
 > hablante nativo. Para los detalles, consulte el [README en inglés](https://github.com/alexkozler/Gen5W-EQ-Engine#install); si hay
@@ -26,7 +26,11 @@
 3. Con el vehículo encendido y Android en marcha, conecte la memoria de instalación al puerto USB de la unidad principal.
 4. Confirme la instalación cuando NEMESIS lo pregunte y deje la memoria conectada hasta que termine. NEMESIS 1.16 muestra
    "Operation completed successfully"; desde NEMESIS 1.17 se abre Package Manager y muestra EQ Engine en Installed.
-5. Retire la memoria y **reinicie la unidad principal**: apague el vehículo y vuelva a encenderlo.
+5. Retire la memoria y **reinicie la unidad principal**. Desde NEMESIS 1.17, NEMESIS Manager ofrece el reinicio cuando termina la
+   instalación: "Restart Now" para reiniciar ahora, o "Later" para hacerlo usted más tarde. Si no responde, la unidad se reinicia
+   sola al terminar la cuenta regresiva (15 s), así que mantenga el vehículo estacionado. Con NEMESIS 1.16, o después de "Later", apague el vehículo y
+   vuelva a encenderlo. Si la memoria sigue conectada después del reinicio, NEMESIS pregunta "Updating EQ Engine
+   requires reinstalling": esta vez responda No.
 6. Abra EQ Engine desde NEMESIS Manager > My Packages > EQ Engine > Launch. Ponga música: en la página **Estado**, el recuadro
    **Salida** debe mostrar "48 kHz, sin conversión" con Android Auto, o "CarPlay, 44.1 kHz" (o 48 kHz) con CarPlay. El idioma de la
    app se cambia en **Ajustes > Idioma**.
@@ -34,7 +38,7 @@
 ## Actualizar
 
 Instale la versión nueva de la misma forma. Cuando NEMESIS pregunte "Updating EQ Engine requires reinstalling", responda Yes,
-espere a que termine y **reinicie la unidad principal**. Se conservan los ajustes, Perfil 1 a 4 y el idioma.
+espere a que termine y **reinicie la unidad principal** como en el paso 5. Se conservan los ajustes, Perfil 1 a 4 y el idioma.
 
 ## Desactivar y desinstalar
 

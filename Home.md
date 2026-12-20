@@ -1,5 +1,5 @@
 What each page and button does, how it works underneath, and what to do when something is wrong.
-This describes **EQ Engine 0.8.7**. For installing, updating and uninstalling, see the
+This describes **EQ Engine 0.8.8**. For installing, updating and uninstalling, see the
 [project README](https://github.com/alexkozler/Gen5W-EQ-Engine#install).
 
 > [!NOTE]

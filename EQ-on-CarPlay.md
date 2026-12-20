@@ -25,7 +25,8 @@ to run inside that app.
   exactly as before. It then points four entries of the CarPlay audio library's import table
   (`pcm_open`, `pcm_close`, `pcm_write`, `pcm_read`, found from its dynamic symbol table) at its
   own functions. No code is changed.
-- Each of those calls is handed on to the car's TinyALSA. The stream it treats as **music** is
+- Each of those calls is handed on to the car's TinyALSA, or to another package's library that stood
+  in front of it ([With other add-ons](#with-other-add-ons)). The stream it treats as **music** is
   the one CarPlay opens on the main speaker link at 44.1 or 48 kHz, 16-bit stereo; that stream is
   first run through EQ Engine's filter, into a buffer of its own. CarPlay's music always comes that
   way. EQ Engine cannot see what a stream is for, so another sound CarPlay played there in that
@@ -57,6 +58,13 @@ EQ Engine keeps out of their way:
 - it was tested with HMG-API and its wireless CarPlay and Android Auto package: wired and wireless
   CarPlay played through EQ Engine with HMG-API's hooks in the app. Diagnostics shows whether
   HMG-API's hooks are in the CarPlay app;
+- if another package already stands in front of TinyALSA in the CarPlay audio library (one that taps
+  CarPlay's music, for example to make lights follow it), EQ Engine takes the call in front of it and
+  hands each call on to it, so the other package gets the music with the EQ. Through
+  0.8.7 EQ Engine left such a call alone, so CarPlay's music could play without the EQ, and Diagnostics
+  said it "found no audio to work on". A call that points anywhere other than a library's code is still
+  left alone. One that another package changes after EQ Engine took it stays as that package set it;
+  All logs say so;
 - if another package has laid a file of its own over `libCarPlayAndroid.so`, EQ on CarPlay stays
   off (and says so) rather than covering it, and turning EQ Engine off, uninstalling it or the
   rescue stick never take another package's mount away: EQ Engine unmounts only its own files
